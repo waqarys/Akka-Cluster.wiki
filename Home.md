@@ -1,7 +1,5 @@
 # Akka Cluster Fundamentals
 
-- Akka Streams enables the consumption of streaming data, in a fully non-blocking, asynchronous manner. It allows us to consume that data while providing non-blocking backpressure to prevent mailbox overflows.
-
 * [1 Introduction](Intro)
 * [2 Akka CLuster](Akka_Cluster)
 * [3 Cluster Formation](Cluster_Formation)
