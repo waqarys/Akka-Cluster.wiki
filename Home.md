@@ -8,3 +8,4 @@
 * [6 Cluster Failure](Cluster_Failure)
 * [7 Manually Healing a Cluster](Cluster_Healing)
 * [8 Split Brain](Split_Brain)
+* [9 Split Brain Resolver](Split_Brain_Resolver)
